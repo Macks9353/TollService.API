@@ -1,0 +1,11 @@
+@TollService.API_HostAddress = http://localhost:5081
+
+GET {{TollService.API_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{TollService.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
